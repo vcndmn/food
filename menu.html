@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Savory Bites</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="menu-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Savory Bites</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="menu.html" class="nav-link active">Menu</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Hero -->
+    <section class="menu-hero">
+        <div class="menu-hero-background">
+            <div class="menu-hero-overlay"></div>
+        </div>
+        <div class="menu-hero-content">
+            <h1 class="menu-hero-title">Our Menu</h1>
+            <p class="menu-hero-subtitle">A culinary journey through flavors and traditions</p>
+        </div>
+    </section>
+
+    <!-- Menu Filter -->
+    <section class="menu-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="appetizers">Appetizers</button>
+                <button class="filter-btn" data-category="mains">Main Courses</button>
+                <button class="filter-btn" data-category="desserts">Desserts</button>
+                <button class="filter-btn" data-category="beverages">Beverages</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Sections -->
+    <section class="menu-sections">
+        <div class="container">
+            <!-- Appetizers -->
+            <div class="menu-section" data-category="appetizers">
+                <div class="section-header">
+                    <h2 class="section-title">Appetizers</h2>
+                    <p class="section-subtitle">Start your culinary journey</p>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=400&h=300&fit=crop" alt="Truffle Arancini">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Truffle Arancini</h3>
+                                <span class="price">$16</span>
+                            </div>
+                            <p>Crispy risotto balls with black truffle and aged parmesan, served with truffle aioli</p>
+                            <div class="menu-item-tags">
+                                <span class="tag vegetarian">Vegetarian</span>
+                                <span class="tag gluten-free">Gluten Free</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=400&h=300&fit=crop" alt="Lobster Bisque">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Lobster Bisque</h3>
+                                <span class="price">$18</span>
+                            </div>
+                            <p>Rich and creamy soup with fresh Maine lobster, cognac, and chives</p>
+                            <div class="menu-item-tags">
+                                <span class="tag gluten-free">Gluten Free</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=400&h=300&fit=crop" alt="Burrata Caprese">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Burrata Caprese</h3>
+                                <span class="price">$14</span>
+                            </div>
+                            <p>Fresh burrata with heirloom tomatoes, basil oil, and aged balsamic</p>
+                            <div class="menu-item-tags">
+                                <span class="tag vegetarian">Vegetarian</span>
+                                <span class="tag gluten-free">Gluten Free</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="400">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=400&h=300&fit=crop" alt="Oysters Rockefeller">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Oysters Rockefeller</h3>
+                                <span class="price">$22</span>
+                            </div>
+                            <p>Fresh Blue Point oysters with spinach, herbs, and hollandaise sauce</p>
+                            <div class="menu-item-tags">
+                                <span class="tag gluten-free">Gluten Free</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="500">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=400&h=300&fit=crop" alt="Tuna Tartare">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Tuna Tartare</h3>
+                                <span class="price">$20</span>
+                            </div>
+                            <p>Sashimi-grade tuna with avocado, sesame oil, and crispy wontons</p>
+                            <div class="menu-item-tags">
+                                <span class="tag gluten-free">Gluten Free</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Courses -->
+            <div class="menu-section" data-category="mains">
+                <div class="section-header">
+                    <h2 class="section-title">Main Courses</h2>
+                    <p class="section-subtitle">Our signature creations</p>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item featured" data-aos="fade-up" data-aos-delay="100">
+                        <div class="featured-badge">Chef's Special</div>
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=400&h=300&fit=crop" alt="Wagyu Ribeye">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Wagyu Ribeye</h3>
+                                <span class="price">$85</span>
+                            </div>
+                            <p>Premium A5 wagyu with truffle butter, roasted vegetables, and red wine reduction</p>
+                            <div class="menu-item-tags">
+                                <span class="tag gluten-free">Gluten Free</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&h=300&fit=crop" alt="Lobster Risotto">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Lobster Risotto</h3>
+                                <span class="price">$42</span>
+                            </div>
+                            <p>Creamy arborio rice with fresh Maine lobster, saffron, and parmesan</p>
+                            <div class="menu-item-tags">
+                                <span class="tag gluten-free">Gluten Free</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc353d2e5?w=400&h=300&fit=crop" alt="Truffle Carbonara">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Truffle Carbonara</h3>
+                                <span class="price">$28</span>
+                            </div>
+                            <p>Handmade pasta with black truffle, pancetta, and aged parmesan</p>
+                            <div class="menu-item-tags">
+                                <span class="tag vegetarian">Vegetarian Option</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="400">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=400&h=300&fit=crop" alt="Duck Confit">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Duck Confit</h3>
+                                <span class="price">$38</span>
+                            </div>
+                            <p>Slow-cooked duck leg with cherry gastrique and roasted root vegetables</p>
+                            <div class="menu-item-tags">
+                                <span class="tag gluten-free">Gluten Free</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="500">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=400&h=300&fit=crop" alt="Salmon Wellington">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Salmon Wellington</h3>
+                                <span class="price">$32</span>
+                            </div>
+                            <p>Atlantic salmon wrapped in puff pastry with spinach and dill cream sauce</p>
+                            <div class="menu-item-tags">
+                                <span class="tag gluten-free">Gluten Free Option</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="600">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=400&h=300&fit=crop" alt="Rack of Lamb">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Rack of Lamb</h3>
+                                <span class="price">$45</span>
+                            </div>
+                            <p>Herb-crusted New Zealand lamb with rosemary jus and seasonal vegetables</p>
+                            <div class="menu-item-tags">
+                                <span class="tag gluten-free">Gluten Free</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div class="menu-section" data-category="desserts">
+                <div class="section-header">
+                    <h2 class="section-title">Desserts</h2>
+                    <p class="section-subtitle">Sweet endings to perfect meals</p>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&h=300&fit=crop" alt="Chocolate Soufflé">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Chocolate Soufflé</h3>
+                                <span class="price">$16</span>
+                            </div>
+                            <p>Warm chocolate soufflé with vanilla bean ice cream and berry coulis</p>
+                            <div class="menu-item-tags">
+                                <span class="tag vegetarian">Vegetarian</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&h=300&fit=crop" alt="Tiramisu">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Classic Tiramisu</h3>
+                                <span class="price">$14</span>
+                            </div>
+                            <p>Traditional Italian dessert with espresso-soaked ladyfingers and mascarpone</p>
+                            <div class="menu-item-tags">
+                                <span class="tag vegetarian">Vegetarian</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400&h=300&fit=crop" alt="Crème Brûlée">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Vanilla Crème Brûlée</h3>
+                                <span class="price">$12</span>
+                            </div>
+                            <p>Classic French dessert with vanilla bean custard and caramelized sugar</p>
+                            <div class="menu-item-tags">
+                                <span class="tag vegetarian">Vegetarian</span>
+                                <span class="tag gluten-free">Gluten Free</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="400">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&h=300&fit=crop" alt="Chocolate Lava Cake">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Chocolate Lava Cake</h3>
+                                <span class="price">$15</span>
+                            </div>
+                            <p>Warm chocolate cake with molten center, served with vanilla ice cream</p>
+                            <div class="menu-item-tags">
+                                <span class="tag vegetarian">Vegetarian</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="500">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&h=300&fit=crop" alt="Cheesecake">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>New York Cheesecake</h3>
+                                <span class="price">$13</span>
+                            </div>
+                            <p>Classic cheesecake with graham cracker crust and berry compote</p>
+                            <div class="menu-item-tags">
+                                <span class="tag vegetarian">Vegetarian</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Beverages -->
+            <div class="menu-section" data-category="beverages">
+                <div class="section-header">
+                    <h2 class="section-title">Beverages</h2>
+                    <p class="section-subtitle">Perfect pairings for every dish</p>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=300&fit=crop" alt="Wine Selection">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Wine Selection</h3>
+                                <span class="price">$12-45</span>
+                            </div>
+                            <p>Curated selection of wines from around the world, perfect for food pairing</p>
+                            <div class="menu-item-tags">
+                                <span class="tag alcoholic">Alcoholic</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&h=300&fit=crop" alt="Craft Cocktails">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Craft Cocktails</h3>
+                                <span class="price">$16-22</span>
+                            </div>
+                            <p>Artisanal cocktails made with premium spirits and fresh ingredients</p>
+                            <div class="menu-item-tags">
+                                <span class="tag alcoholic">Alcoholic</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=300&fit=crop" alt="Fresh Juices">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Fresh Juices</h3>
+                                <span class="price">$8-12</span>
+                            </div>
+                            <p>Freshly squeezed juices and smoothies made with seasonal fruits</p>
+                            <div class="menu-item-tags">
+                                <span class="tag healthy">Healthy</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="400">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=300&fit=crop" alt="Craft Beer">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Craft Beer Selection</h3>
+                                <span class="price">$8-12</span>
+                            </div>
+                            <p>Local and international craft beers, rotating selection</p>
+                            <div class="menu-item-tags">
+                                <span class="tag alcoholic">Alcoholic</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="500">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&h=300&fit=crop" alt="Coffee & Tea">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Coffee & Tea</h3>
+                                <span class="price">$4-8</span>
+                            </div>
+                            <p>Premium coffee and artisanal teas, perfect for any time of day</p>
+                            <div class="menu-item-tags">
+                                <span class="tag healthy">Healthy</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="menu-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Experience Our Menu?</h2>
+                <p>Book your table today and embark on a culinary journey you'll never forget</p>
+                <a href="contact.html" class="btn btn-primary">Make Reservation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Savory Bites</h3>
+                    <p>Creating unforgettable dining experiences through culinary excellence and warm hospitality.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="contact.html">Reservations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Culinary Street, Food City</p>
+                        <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@savorybites.com</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Hours</h4>
+                    <div class="hours">
+                        <p>Mon-Thu: 5:00 PM - 10:00 PM</p>
+                        <p>Fri-Sat: 5:00 PM - 11:00 PM</p>
+                        <p>Sunday: 4:00 PM - 9:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Savory Bites. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="menu-script.js"></script>
+</body>
+</html>
